@@ -1,0 +1,24 @@
+{
+  "name": "@yubi/finance-core",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Deterministic fixed-income financial calculation core powered by Decimal.js",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "development": "./src/index.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@yubi/shared": "0.1.0",
+    "decimal.js": "10.5.0"
+  }
+}
